@@ -17,7 +17,6 @@ public class App {
         Thread[] threads = new Thread[threadCount];
 
 
-
         Runnable task = () -> {
             String threadName = Thread.currentThread().getName();
             int myLetter = Integer.parseInt(threadName.substring(7));
